@@ -61,27 +61,6 @@ _Note: if you're using Jupyter Server:_
 jupyter server extension enable --py jupyter_resource_usage  --sys-prefix
 ```
 
-## Classic notebook extension
-
-Install and enable the nbextension for use with Jupyter Classic Notebook.
-
-```bash
-jupyter nbextension install --py jupyter_resource_usage --symlink --sys-prefix
-jupyter nbextension enable --py jupyter_resource_usage --sys-prefix
-```
-
-Start a Jupyter Notebook instance, open a new notebook and check out the memory usage in the top right!
-
-```bash
-jupyter notebook
-```
-
-If you want to test the memory limit display functionality, you can do so by setting the `MEM_LIMIT` environment variable (in bytes) when starting `jupyter notebook`.
-
-```bash
-MEM_LIMIT=$(expr 128 \* 1024 \* 1024) jupyter notebook
-```
-
 ## JupyterLab extension
 
 The JupyterLab extension for `jupyter-resource-usage` was bootstrapped from the [extension cookiecutter](https://github.com/jupyterlab/extension-cookiecutter-ts), and follows the common patterns and tooling for developing extensions.

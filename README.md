@@ -71,14 +71,6 @@ Or with `conda`:
 conda install -c conda-forge 'jupyter-resource-usage<1.0.0'
 ```
 
-**If your notebook version is < 5.3**, you need to enable the extension manually.
-
-```
-jupyter serverextension enable --py jupyter_resource_usage --sys-prefix
-jupyter nbextension install --py jupyter_resource_usage --sys-prefix
-jupyter nbextension enable --py jupyter_resource_usage --sys-prefix
-```
-
 ## Configuration
 
 ### Memory Limit

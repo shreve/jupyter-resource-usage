@@ -9,20 +9,11 @@ class TestBasic:
         """Check that serverextension hooks are available"""
         from jupyter_resource_usage import (
             _jupyter_server_extension_points,
-            _jupyter_nbextension_paths,
             load_jupyter_server_extension,
         )
 
         assert _jupyter_server_extension_points() == [
             {"module": "jupyter_resource_usage"}
-        ]
-        assert _jupyter_nbextension_paths() == [
-            {
-                "section": "notebook",
-                "dest": "jupyter_resource_usage",
-                "src": "static",
-                "require": "jupyter_resource_usage/main",
-            }
         ]
 
         # mock a notebook app

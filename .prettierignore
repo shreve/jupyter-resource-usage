@@ -4,4 +4,3 @@ node_modules
 **/package.json
 
 jupyter_resource_usage/labextension
-jupyter_resource_usage/static
